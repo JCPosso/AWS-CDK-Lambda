@@ -37,7 +37,7 @@ La función Lambda responde `"Hello World!"` al ser invocada, demostrando el des
 
 ---
 
-### **1️⃣ Instalación de AWS CDK CLI**
+### **Instalación de AWS CDK CLI**
 
 Se instaló AWS CDK de manera global y se verificó la versión:
 
@@ -131,7 +131,7 @@ Se accedió a la URL generada desde CDK, obteniendo la respuesta:
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Juan Camilo Posso**
 AYGO - AWS Cloud Development
